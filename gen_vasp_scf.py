@@ -45,7 +45,7 @@ for file in dirs:
             xc='PBE',
             gga='PE',
             # kpts=(kpts1,kpts2,1),
-            kpts=(3,3,1),
+            kpts=(5,3,1),
             ncore=4,
             gamma = True, # Gamma-centered (defaults to Monkhorst-Pack)
             ldipol = True,
